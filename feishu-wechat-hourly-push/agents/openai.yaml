@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞书微信小时推送"
+  short_description: "飞书项目轮询并通过 MiniMax 稳定微信推送"
+  default_prompt: "Use $feishu-wechat-hourly-push to set up hourly Feishu polling and MiniMax WeChat push for me."
+
+policy:
+  allow_implicit_invocation: true
